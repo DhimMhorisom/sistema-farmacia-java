@@ -1,0 +1,10 @@
+Paracetamol 750mg,45,Caixa
+Amoxicilina 500mg,30,Caixa
+Ibuprofeno 400mg,80,Caixa
+Omeprazol 20mg,60,Caixa
+Losartana 50mg,120,Caixa
+Xarope de Guaco 120ml,25,Frasco
+Vitamina C 1g,90,Caixa
+Insulina Regular 10ml,10,Frasco
+Dipirona 1g,70,Caixa
+Ranitidina 150mg,55,Caixa
